@@ -120,3 +120,4 @@ src/
 - A `anon key` do Supabase é segura para uso no frontend com RLS configurado
 # app
 # app-financeir
+# app-financeir
