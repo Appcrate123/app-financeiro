@@ -119,3 +119,4 @@ src/
 - O Supabase usa RLS (Row Level Security) — configure as políticas para restringir acesso ao seu usuário
 - A `anon key` do Supabase é segura para uso no frontend com RLS configurado
 # app
+# app-financeir
